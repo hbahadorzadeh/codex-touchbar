@@ -1,1 +1,5 @@
-.build/\n.DS_Store\nCodexTouchBar.app/\nShepherd.app/\nShepherd-macos-arm64.zip\n
+.build/
+.DS_Store
+CodexTouchBar.app/
+Shepherd.app/
+Shepherd-macos-arm64.zip

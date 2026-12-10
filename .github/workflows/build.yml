@@ -1,0 +1,20 @@
+name: Build Shepherd
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build app bundle
+        run: zsh scripts/package-app.sh
+      - name: Create archive
+        run: ditto -c -k --keepParent Shepherd.app Shepherd-macos-arm64.zip
+      - name: Upload Shepherd artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Shepherd-macos-arm64
+          path: Shepherd-macos-arm64.zip
