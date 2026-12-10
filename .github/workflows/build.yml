@@ -9,6 +9,8 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Build app bundle
         run: zsh scripts/package-app.sh
       - name: Create archive
