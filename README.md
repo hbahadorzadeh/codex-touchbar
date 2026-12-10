@@ -33,8 +33,8 @@ tail -f /tmp/codex-touchbar.log
 Shepherd is packaged as a Homebrew Cask because it is a native `.app` rather than a command-line-only binary. The included cask is intended for a personal tap:
 
 ```sh
-brew tap hbahadorzadeh/codex-touchbar
-brew install --cask shepherd
+brew tap hbahadorzadeh/codex-touchbar https://github.com/hbahadorzadeh/codex-touchbar
+brew install --cask hbahadorzadeh/codex-touchbar/shepherd
 ```
 
 The release workflow publishes `Shepherd-macos-arm64.zip` when a `v*` tag is pushed. Before publishing a public tap or submitting to Homebrew Cask, replace `sha256 :no_check` in `Casks/shepherd.rb` with the SHA-256 of that immutable release archive, then run `brew audit --new --cask shepherd`.
