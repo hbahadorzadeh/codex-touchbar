@@ -37,7 +37,7 @@ brew tap hbahadorzadeh/codex-touchbar
 brew install --cask hbahadorzadeh/codex-touchbar/shepherd
 ```
 
-The `v1.0.0` release publishes `Shepherd-macos-arm64.zip` with a pinned SHA-256 checksum. This build targets Apple Silicon Macs.
+The `v1.0.1` release publishes `Shepherd-macos-arm64.zip` with a pinned SHA-256 checksum. This build targets Apple Silicon Macs.
 
 ## Package as an app
 
