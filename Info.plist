@@ -8,6 +8,8 @@
 	<string>Shepherd</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.hbahadorzadeh.codex-touchbar</string>
+  <key>CFBundleIconFile</key>
+  <string>Shepherd.png</string>
 	<key>CFBundleName</key>
 	<string>Shepherd</string>
 	<key>CFBundlePackageType</key>
