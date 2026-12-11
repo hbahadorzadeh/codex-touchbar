@@ -1,6 +1,6 @@
 cask "shepherd" do
-  version "1.0.0"
-  sha256 "39cc15f23f057548a8f4f80104623f29a1dbc1887497f4a06f812f412d70fda8"
+  version "1.0.1"
+  sha256 "dfd60e69e9b3aa76a3fad173ad158a95e34866b007d2f1a01e0d444166e6e59f"
 
   url "https://github.com/hbahadorzadeh/codex-touchbar/releases/download/v#{version}/Shepherd-macos-arm64.zip"
   name "Shepherd"
